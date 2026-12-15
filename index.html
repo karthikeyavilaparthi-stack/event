@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BALAJI EVENTS | Luxury Event Planning & Royal Floral Decoration in Visakhapatnam</title>
+    <meta name="description" content="BALAJI EVENTS led by P. Srinu (15+ Years Experience) in Gajuwaka, Visakhapatnam. Ultra-luxury wedding planning, heavy floral stage decoration, mandaps, chandeliers, and bespoke celebrations.">
+    <meta name="keywords" content="Balaji Events, Luxury Event Planner Visakhapatnam, Wedding Decoration Gajuwaka, P. Srinu Event Planner, Royal Wedding Stage Decoration Vizag">
+    
+    <!-- Google Fonts: Cinzel, Cormorant Garamond, Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#060608',
+                        velvet: '#0D0D12',
+                        cardbg: '#121218',
+                        gold: {
+                            light: '#F9E596',
+                            DEFAULT: '#D4AF37',
+                            dark: '#997A15',
+                            bronze: '#B8860B'
+                        }
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        cormorant: ['Cormorant Garamond', 'serif'],
+                        montserrat: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Luxury Styles & Animations */
+        body {
+            background-color: #060608;
+            color: #F3EFE6;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Metallic Gold Gradient Text */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #BF953F 0%, #FCF6BA 35%, #B38728 65%, #FBF5B7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shine 5s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        /* Glowing Gold Button */
+        .btn-royal-gold {
+            background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #B8860B 100%);
+            color: #060608;
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.35);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-royal-gold:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(212, 175, 55, 0.7);
+        }
+
+        .btn-outline-gold {
+            border: 1px solid #D4AF37;
+            color: #F9E596;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            background: rgba(13, 13, 18, 0.6);
+            backdrop-filter: blur(8px);
+            transition: all 0.4s ease;
+        }
+
+        .btn-outline-gold:hover {
+            background: rgba(212, 175, 55, 0.18);
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Glassmorphism Luxury Cards */
+        .luxury-glass {
+            background: linear-gradient(145deg, rgba(22, 22, 29, 0.85), rgba(10, 10, 14, 0.92));
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+            transition: all 0.4s ease;
+        }
+
+        .luxury-glass:hover {
+            border-color: rgba(212, 175, 55, 0.75);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.15);
+            transform: translateY(-6px);
+        }
+
+        .service-photo {
+            transition: transform 0.6s ease, filter 0.6s ease;
+        }
+
+        .luxury-glass:hover .service-photo {
+            transform: scale(1.06);
+            filter: saturate(1.12) contrast(1.04);
+        }
+
+        /* Hero Entrance Animations */
+        @keyframes fadeUpReveal {
+            0% {
+                opacity: 0;
+                transform: translateY(35px) scale(0.97);
+                letter-spacing: 0.25em;
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+                letter-spacing: 0.14em;
+            }
+        }
+
+        .hero-title-anim {
+            animation: fadeUpReveal 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* 3D Rotating Hero Stage Showcase */
+        .stage-3d-wrapper {
+            perspective: 1400px;
+            width: 100%;
+            height: 360px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            margin-top: 1.5rem;
+        }
+
+        .stage-3d-carousel {
+            width: 320px;
+            height: 220px;
+            position: relative;
+            transform-style: preserve-3d;
+            animation: rotate3DStage 32s infinite linear;
+        }
+
+        .stage-3d-carousel:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes rotate3DStage {
+            from { transform: rotateY(0deg); }
+            to { transform: rotateY(-360deg); }
+        }
+
+        .stage-3d-item {
+            position: absolute;
+            width: 300px;
+            height: 205px;
+            left: 10px;
+            top: 8px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid rgba(212, 175, 55, 0.75);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.9), 0 0 20px rgba(212, 175, 55, 0.35);
+            background: #0D0D12;
+            transition: border-color 0.3s ease;
+        }
+
+        .stage-3d-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .stage-3d-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .stage-3d-caption {
+            position: absolute;
+            bottom: 0;
+            inset-x: 0;
+            background: linear-gradient(to top, rgba(6,6,8,0.95), rgba(6,6,8,0.5), transparent);
+            padding: 18px 12px 8px;
+            font-family: 'Cinzel', serif;
+            font-size: 0.75rem;
+            color: #F9E596;
+            letter-spacing: 0.08em;
+            text-align: center;
+        }
+
+        /* 6 Panels positioned in a 3D Cylinder */
+        .stage-3d-item:nth-child(1) { transform: rotateY(0deg) translateZ(340px); }
+        .stage-3d-item:nth-child(2) { transform: rotateY(60deg) translateZ(340px); }
+        .stage-3d-item:nth-child(3) { transform: rotateY(120deg) translateZ(340px); }
+        .stage-3d-item:nth-child(4) { transform: rotateY(180deg) translateZ(340px); }
+        .stage-3d-item:nth-child(5) { transform: rotateY(240deg) translateZ(340px); }
+        .stage-3d-item:nth-child(6) { transform: rotateY(300deg) translateZ(340px); }
+
+        @media (max-width: 768px) {
+            .stage-3d-wrapper { height: 270px; }
+            .stage-3d-carousel { width: 220px; height: 155px; }
+            .stage-3d-item { width: 210px; height: 145px; left: 5px; }
+            .stage-3d-item:nth-child(1) { transform: rotateY(0deg) translateZ(215px); }
+            .stage-3d-item:nth-child(2) { transform: rotateY(60deg) translateZ(215px); }
+            .stage-3d-item:nth-child(3) { transform: rotateY(120deg) translateZ(215px); }
+            .stage-3d-item:nth-child(4) { transform: rotateY(180deg) translateZ(215px); }
+            .stage-3d-item:nth-child(5) { transform: rotateY(240deg) translateZ(215px); }
+            .stage-3d-item:nth-child(6) { transform: rotateY(300deg) translateZ(215px); }
+        }
+
+        /* Scroll Reveal Utility */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Luxury Visiting Card 3D Flip */
+        .vcard-perspective {
+            perspective: 1200px;
+        }
+        .vcard-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+        }
+        .vcard-perspective:hover .vcard-inner,
+        .vcard-perspective.flipped .vcard-inner {
+            transform: rotateY(180deg);
+        }
+        .vcard-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 16px;
+        }
+        .vcard-back {
+            transform: rotateY(180deg);
+        }
+
+        /* Royal Divider */
+        .royal-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            margin: 1rem auto;
+        }
+        .royal-divider span.line {
+            height: 1px;
+            width: 70px;
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+        }
+
+        .gallery-item,
+        .floral-feature-card {
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+            transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+        }
+
+        .gallery-item:hover,
+        .floral-feature-card:hover {
+            border-color: rgba(212, 175, 55, 0.85);
+            box-shadow: 0 20px 50px rgba(212, 175, 55, 0.16);
+            transform: translateY(-5px);
+        }
+
+        .gallery-item img,
+        .floral-feature-card img {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .gallery-item:hover img,
+        .floral-feature-card:hover img {
+            transform: scale(1.09);
+        }
+
+        .gallery-filter-btn[aria-pressed="true"] {
+            background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #B8860B 100%);
+            color: #060608;
+            border-color: transparent;
+        }
+
+        .mobile-nav-link {
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+        }
+
+        @media (max-width: 640px) {
+            .gallery-filter-btn {
+                min-height: 44px;
+                padding-inline: 1rem;
+            }
+
+            .floating-action {
+                width: 48px;
+                height: 48px;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #060608; }
+        ::-webkit-scrollbar-thumb { background: #997A15; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus fixed top-2 left-2 z-[60] bg-gold text-obsidian px-4 py-3 rounded font-cinzel text-xs">SKIP TO MAIN CONTENT</a>
+
+    <!-- STICKY NAVIGATION BAR -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-obsidian/80 backdrop-blur-md border-b border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Monogram + Name -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-full border-2 border-gold flex items-center justify-center bg-velvet shadow-[0_0_15px_rgba(212,175,55,0.35)] group-hover:scale-105 transition-transform">
+                        <span class="font-cinzel font-bold text-lg gold-gradient-text tracking-tighter">BE</span>
+                    </div>
+                    <div>
+                        <span class="block font-cinzel font-bold text-lg sm:text-xl tracking-widest gold-gradient-text leading-none">BALAJI EVENTS</span>
+                        <span class="block text-[10px] tracking-[0.25em] text-gold-light/70 uppercase mt-1">Luxury Celebrations</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Links -->
+                <nav class="hidden lg:flex items-center space-x-8 font-cinzel text-xs tracking-[0.18em]">
+                    <a href="#home" class="text-gray-200 hover:text-gold transition-colors">HOME</a>
+                    <a href="#about" class="text-gray-200 hover:text-gold transition-colors">ABOUT US</a>
+                    <a href="#services" class="text-gray-200 hover:text-gold transition-colors">SERVICES</a>
+                    <a href="#gallery" class="text-gray-200 hover:text-gold transition-colors">GALLERY</a>
+                    <a href="#planner" class="text-gray-200 hover:text-gold transition-colors">PLANNER</a>
+                    <a href="#contact" class="text-gray-200 hover:text-gold transition-colors">CONTACT</a>
+                </nav>
+
+                <!-- Quick Call CTA -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="tel:+919866902188" class="btn-outline-gold px-4 py-2 rounded-full text-xs flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-gold"></i>
+                        <span>9866902188</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden text-gold text-2xl p-2 focus:outline-none min-w-11 min-h-11">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-velvet/98 border-b border-gold/30 px-6 py-6 space-y-2 font-cinzel text-sm tracking-widest">
+            <a href="#home" class="text-gray-200 hover:text-gold mobile-nav-link mobile-link">HOME</a>
+            <a href="#about" class="text-gray-200 hover:text-gold mobile-nav-link mobile-link">ABOUT US</a>
+            <a href="#services" class="text-gray-200 hover:text-gold mobile-nav-link mobile-link">SERVICES</a>
+            <a href="#gallery" class="text-gray-200 hover:text-gold mobile-nav-link mobile-link">GALLERY</a>
+            <a href="#planner" class="text-gray-200 hover:text-gold mobile-nav-link mobile-link">EVENT PLANNER</a>
+            <a href="#contact" class="text-gray-200 hover:text-gold mobile-nav-link mobile-link">CONTACT US</a>
+            <div class="pt-3 border-t border-gold/20 flex gap-3">
+                <a href="tel:+919866902188" class="btn-royal-gold flex-1 text-center py-2.5 rounded text-xs">CALL 9866902188</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+    <!-- 3. HOMEPAGE – CINEMATIC HERO SECTION WITH 3D ROTATING LUXURY FLORAL STAGES -->
+    <section id="home" class="relative min-h-screen flex flex-col justify-center items-center pt-28 pb-16 px-4 overflow-hidden">
+        <!-- Full-Screen Luxury Wedding Stage Background with Golden Chandeliers & Heavy Florals -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/169190/pexels-photo-169190.jpeg?auto=compress&cs=tinysrgb&w=2000" 
+                 alt="Royal Luxury Wedding Stage with Golden Chandeliers and Heavy Floral Arrangements" 
+                 class="w-full h-full object-cover object-center scale-105 animate-[pulse_18s_ease-in-out_infinite]" fetchpriority="high">
+            <div class="absolute inset-0 bg-gradient-to-b from-obsidian/85 via-obsidian/75 to-obsidian"></div>
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.12)_0%,rgba(6,6,8,0.92)_100%)]"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-6xl mx-auto text-center">
+            <!-- Experience Badge -->
+            <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full border border-gold/50 bg-obsidian/75 backdrop-blur-md mb-6 shadow-[0_0_20px_rgba(212,175,55,0.2)]">
+                <i class="fa-solid fa-crown text-gold text-xs"></i>
+                <span class="font-cinzel text-xs sm:text-sm tracking-[0.22em] text-gold-light uppercase">15+ Years of Excellence in Luxury Event Planning</span>
+            </div>
+
+            <!-- Main Animated Title -->
+            <h1 class="hero-title-anim font-cinzel font-extrabold text-4xl sm:text-6xl md:text-7xl lg:text-8xl gold-gradient-text drop-shadow-[0_6px_25px_rgba(0,0,0,0.9)] leading-tight">
+                BALAJI EVENTS
+            </h1>
+
+            <div class="royal-divider">
+                <span class="line"></span>
+                <i class="fa-solid fa-gem text-gold text-xs"></i>
+                <span class="line"></span>
+            </div>
+
+            <!-- Cinematic Tagline -->
+            <p class="font-cormorant italic text-2xl sm:text-3xl md:text-4xl text-gold-light/95 max-w-3xl mx-auto mt-2 leading-relaxed">
+                "Creating Unforgettable Moments, Designing Extraordinary Celebrations."
+            </p>
+            <p class="text-xs sm:text-sm tracking-[0.25em] uppercase text-gray-300 mt-2">
+                Your Dreams, Our Grand Celebrations &bull; Gajuwaka, Visakhapatnam
+            </p>
+
+            <!-- Hero Action Buttons -->
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
+                <a href="#services" class="btn-royal-gold px-8 py-4 rounded-sm text-xs sm:text-sm w-full sm:w-auto">
+                    EXPLORE OUR EVENTS
+                </a>
+                <a href="#contact" class="btn-outline-gold px-8 py-4 rounded-sm text-xs sm:text-sm w-full sm:w-auto">
+                    CONTACT US
+                </a>
+            </div>
+
+            <!-- 3D ROTATING PHOTO CAROUSEL (HEAVY FLORAL & ROYAL CHANDELIER DESIGNS) -->
+            <div class="mt-10">
+                <p class="font-cinzel text-[11px] tracking-[0.3em] text-gold/80 uppercase mb-1">
+                    <i class="fa-solid fa-rotate mr-2"></i>3D Royal Stage & Floral Showcase
+                </p>
+                <div class="stage-3d-wrapper">
+                    <div class="stage-3d-carousel">
+                        <div class="stage-3d-item">
+                            <img src="https://images.pexels.com/photos/1444442/pexels-photo-1444442.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Grand Indian floral wedding mandap" loading="lazy" decoding="async">
+                            <div class="stage-3d-caption">Imperial Floral Wedding Mandap</div>
+                        </div>
+                        <div class="stage-3d-item">
+                            <img src="https://images.pexels.com/photos/3014856/pexels-photo-3014856.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Luxury wedding reception with elegant decor" loading="lazy" decoding="async">
+                            <div class="stage-3d-caption">Crystal Chandelier Reception</div>
+                        </div>
+                        <div class="stage-3d-item">
+                            <img src="https://images.pexels.com/photos/931177/pexels-photo-931177.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Rose and orchid floral stage decoration" loading="lazy" decoding="async">
+                            <div class="stage-3d-caption">Cascading Rose & Orchid Stage</div>
+                        </div>
+                        <div class="stage-3d-item">
+                            <img src="https://images.pexels.com/photos/2306281/pexels-photo-2306281.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Royal outdoor floral wedding pavilion" loading="lazy" decoding="async">
+                            <div class="stage-3d-caption">Royal Outdoor Floral Pavilion</div>
+                        </div>
+                        <div class="stage-3d-item">
+                            <img src="https://images.pexels.com/photos/948187/pexels-photo-948187.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Golden marigold and fresh flower decor" loading="lazy" decoding="async">
+                            <div class="stage-3d-caption">Traditional Marigold & Jasmine</div>
+                        </div>
+                        <div class="stage-3d-item">
+                            <img src="https://images.pexels.com/photos/1024960/pexels-photo-1024960.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Candlelit luxury floral dining setup" loading="lazy" decoding="async">
+                            <div class="stage-3d-caption">Bespoke Floral Banquet</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ABOUT US SECTION -->
+    <section id="about" class="py-24 px-4 sm:px-6 lg:px-8 bg-velvet relative border-t border-gold/15">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Luxury Imagery -->
+                <div class="lg:col-span-5 relative reveal-on-scroll">
+                    <div class="relative rounded-xl overflow-hidden border-2 border-gold/40 shadow-[0_20px_50px_rgba(0,0,0,0.85)]">
+                        <img src="https://images.pexels.com/photos/1444442/pexels-photo-1444442.jpeg?auto=compress&cs=tinysrgb&w=1200" 
+                             alt="Heavy Floral Luxury Stage Decoration by Balaji Events" 
+                             class="w-full h-[470px] object-cover" loading="lazy" decoding="async">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+                        <div class="absolute bottom-5 left-5 right-5 p-4 luxury-glass rounded-lg">
+                            <p class="font-cinzel text-gold text-sm tracking-widest">EVERY CELEBRATION DESERVES ROYALTY</p>
+                            <p class="text-xs text-gray-300 mt-1">Bespoke Heavy Floral Architecture &bull; Visakhapatnam</p>
+                        </div>
+                    </div>
+                    <!-- Floating 15+ Years Badge -->
+                    <div class="hidden sm:flex flex-col items-center justify-center w-32 h-32 rounded-full bg-obsidian border-2 border-gold shadow-[0_0_30px_rgba(212,175,55,0.4)] absolute -top-6 -right-6">
+                        <span class="font-cinzel font-extrabold text-3xl gold-gradient-text">15+</span>
+                        <span class="font-cinzel text-[10px] tracking-widest text-gold-light uppercase text-center leading-tight mt-1">Years of<br>Mastery</span>
+                    </div>
+                </div>
+
+                <!-- Right Narrative & Highlights -->
+                <div class="lg:col-span-7 reveal-on-scroll">
+                    <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">Heritage of Luxury</span>
+                    <h2 class="font-cinzel font-bold text-3xl sm:text-5xl gold-gradient-text mt-2">ABOUT BALAJI EVENTS</h2>
+                    <div class="w-24 h-0.5 bg-gradient-to-r from-gold to-transparent my-5"></div>
+
+                    <p class="text-gray-200 text-base sm:text-lg leading-relaxed font-light">
+                        Welcome to <strong class="text-gold-light font-semibold">BALAJI EVENTS</strong>, where creativity meets perfection. Led by experienced event planner <strong class="text-gold-light font-semibold">P. Srinu</strong>, we bring over <span class="text-gold font-medium">15 years of experience</span> in creating extraordinary celebrations.
+                    </p>
+                    <p class="text-gray-300 text-base leading-relaxed font-light mt-4">
+                        From grand weddings and traditional ceremonies to birthdays, corporate events and special occasions, we transform your ideas into unforgettable experiences.
+                    </p>
+                    <p class="text-gray-300 text-base leading-relaxed font-light mt-4">
+                        Our passion for luxury designs, creative heavy floral decorations and professional event management makes every celebration special.
+                    </p>
+
+                    <!-- 5 Key Highlights Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+                        <div class="luxury-glass p-4 rounded-lg flex items-center gap-3.5">
+                            <i class="fa-solid fa-award text-gold text-xl"></i>
+                            <span class="font-cinzel text-xs sm:text-sm tracking-wider text-gold-light">15+ Years of Experience</span>
+                        </div>
+                        <div class="luxury-glass p-4 rounded-lg flex items-center gap-3.5">
+                            <i class="fa-solid fa-spa text-gold text-xl"></i>
+                            <span class="font-cinzel text-xs sm:text-sm tracking-wider text-gold-light">Creative Luxury Designs</span>
+                        </div>
+                        <div class="luxury-glass p-4 rounded-lg flex items-center gap-3.5">
+                            <i class="fa-solid fa-compass-drafting text-gold text-xl"></i>
+                            <span class="font-cinzel text-xs sm:text-sm tracking-wider text-gold-light">Professional Event Planning</span>
+                        </div>
+                        <div class="luxury-glass p-4 rounded-lg flex items-center gap-3.5">
+                            <i class="fa-solid fa-crown text-gold text-xl"></i>
+                            <span class="font-cinzel text-xs sm:text-sm tracking-wider text-gold-light">Complete Event Management</span>
+                        </div>
+                        <div class="luxury-glass p-4 rounded-lg flex items-center gap-3.5 sm:col-span-2">
+                            <i class="fa-solid fa-heart text-gold text-xl"></i>
+                            <span class="font-cinzel text-xs sm:text-sm tracking-wider text-gold-light">100% Customer Satisfaction & Bespoke Execution</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. OUR EVENT SERVICES -->
+    <section id="services" class="py-24 px-4 sm:px-6 lg:px-8 bg-obsidian relative border-t border-gold/15">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">Curated Perfection</span>
+                <h2 class="font-cinzel font-bold text-3xl sm:text-5xl gold-gradient-text mt-2">OUR EVENT SERVICES</h2>
+                <div class="royal-divider">
+                    <span class="line"></span>
+                    <i class="fa-solid fa-crown text-gold text-xs"></i>
+                    <span class="line"></span>
+                </div>
+                <p class="font-cormorant italic text-2xl sm:text-3xl text-gold-light mt-2">
+                    "Whatever the Occasion, We Make It Extraordinary."
+                </p>
+            </div>
+
+            <!-- 12 Services Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                
+                <!-- 1. Luxury Wedding Planning -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="shared-wedding-stage.png" alt="Luxury Indian wedding stage with floral decoration" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Luxury Wedding Planning</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">End-to-end royal wedding conceptualization, venue styling, hospitality, and seamless execution.</p>
+                    </div>
+                </div>
+
+                <!-- 2. Wedding Stage Decoration -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="shared-royal-stage.png" alt="Royal wedding stage with golden drapes and flowers" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Wedding Stage Decoration</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Grand architectural backdrops dripping with exotic fresh roses, orchids, and golden chandeliers.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Engagement Ceremonies -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="https://images.pexels.com/photos/1444442/pexels-photo-1444442.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Elegant engagement ceremony floral stage" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Engagement Ceremonies</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Opulent floral ring-exchange stages, custom thrones, and warm romantic ambient lighting.</p>
+                    </div>
+                </div>
+
+                <!-- 4. Birthday Celebrations (Rich Floral & Royal Theme - Zero Balloons) -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="shared-floral-stage.png" alt="Luxury floral birthday celebration stage" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Birthday Celebrations</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Bespoke royal themed milestone birthdays with lush floral walls, crystal centerpieces, and luxury lounges.</p>
+                    </div>
+                </div>
+
+                <!-- 5. Reception Events -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="assets/images/service-reception-indian.jpg" alt="Indian wedding reception with floral canopy and elegant lighting" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Reception Events</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Red-carpet glamour, grand floral walkways, crystal chandeliers, and majestic couple seating.</p>
+                    </div>
+                </div>
+
+                <!-- 6. Haldi and Mehendi Functions -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="assets/images/service-haldi-indian.jpg" alt="Indian Haldi ceremony decorated with vibrant marigold flowers and tassels" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Haldi and Mehendi Functions</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Vibrant marigold cascades, floral swings (jhulas), brass urlis, and artistic drapes.</p>
+                    </div>
+                </div>
+
+                <!-- 7. Baby Shower Celebrations -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="assets/images/service-baby-shower-indian.jpg" alt="Traditional Indian baby shower celebration with festive decorations" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Baby Shower Celebrations</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Elegant pastel and gold floral canopies, traditional Srimantham decor, and serene seating.</p>
+                    </div>
+                </div>
+
+                <!-- 8. Corporate Events -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Premium corporate event stage and production" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Corporate Events</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Executive galas, product launches, award nights, and conferences with precision AV & staging.</p>
+                    </div>
+                </div>
+
+                <!-- 9. Anniversary Celebrations -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="assets/images/service-anniversary-indian.jpg" alt="Luxury Indian anniversary celebration with floral stage and traditional decor" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Anniversary Celebrations</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Silver & Golden Jubilee celebrations adorned with luxury candlelit floral tablescapes.</p>
+                    </div>
+                </div>
+
+                <!-- 10. Traditional and Cultural Events -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="assets/images/service-traditional-indian.jpg" alt="Traditional Indian cultural event with ornate floral mandap" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Traditional & Cultural Events</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Authentic South Indian temple-inspired pillars, jasmine garlands, banana leaves, and heritage themes.</p>
+                    </div>
+                </div>
+
+                <!-- 11. Outdoor Events -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="assets/images/service-outdoor-indian.jpg" alt="Luxury outdoor Indian wedding setup with floral decor" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Outdoor Events</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Open-air lawn pavilions, fairy-light floral canopies, and beachfront destination setups.</p>
+                    </div>
+                </div>
+
+                <!-- 12. Customized Special Occasions -->
+                <div class="luxury-glass rounded-xl group reveal-on-scroll">
+                    <div class="h-48 overflow-hidden rounded-t-xl border-b border-gold/20">
+                        <img src="service-event-photo.png" alt="Bespoke luxury event decoration for special occasions" class="service-photo w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-cinzel font-bold text-base text-gold-light group-hover:text-gold transition-colors">Customized Special Occasions</h3>
+                        <p class="text-xs text-gray-300 mt-2 leading-relaxed">Housewarmings, cradle ceremonies, private VIP dinners, and custom theme productions.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FUNCTION STAGE, SOUND & LED SYSTEMS -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 bg-velvet relative border-t border-gold/15">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal-on-scroll">
+                <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">Complete Function Production</span>
+                <h2 class="font-cinzel font-bold text-3xl sm:text-5xl gold-gradient-text mt-2">ROYAL STAGE, SOUND & LED</h2>
+                <div class="royal-divider">
+                    <span class="line"></span>
+                    <i class="fa-solid fa-volume-high text-gold text-xs"></i>
+                    <span class="line"></span>
+                </div>
+                <p class="text-gray-300 text-sm sm:text-base mt-2">Elegant stage architecture, clear professional audio and vivid LED visuals designed as one seamless celebration experience.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7 max-w-4xl mx-auto">
+                <article class="luxury-glass rounded-xl overflow-hidden group reveal-on-scroll">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Professional stage sound system and speakers" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-cinzel font-bold text-lg text-gold-light">Professional Sound Systems</h3>
+                        <p class="text-xs text-gray-300 mt-3 leading-relaxed">High-quality speakers, wireless microphones, mixers and on-site sound technicians for clear ceremonies and celebrations.</p>
+                    </div>
+                </article>
+
+                <article class="luxury-glass rounded-xl overflow-hidden group reveal-on-scroll">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Large LED screen for event stage visuals" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-cinzel font-bold text-lg text-gold-light">LED Screen & Visuals</h3>
+                        <p class="text-xs text-gray-300 mt-3 leading-relaxed">Bright high-resolution LED walls, live visuals, event names, photography slideshows and coordinated stage content.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. LUXURY EVENT GALLERY -->
+    <section id="gallery" class="py-24 px-4 sm:px-6 lg:px-8 bg-velvet relative border-t border-gold/15">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+                <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">Visual Portfolio</span>
+                <h2 class="font-cinzel font-bold text-3xl sm:text-5xl gold-gradient-text mt-2">LUXURY EVENT GALLERY</h2>
+                <div class="royal-divider">
+                    <span class="line"></span>
+                    <i class="fa-solid fa-camera-retro text-gold text-xs"></i>
+                    <span class="line"></span>
+                </div>
+                <p class="text-gray-300 text-sm sm:text-base mt-2">
+                    Explore our signature heavy floral architecture, royal golden stages, and crystal chandelier installations.
+                </p>
+            </div>
+
+            <div class="flex flex-col items-center gap-3 mb-8">
+                <input id="galleryPhotoInput" type="file" accept="image/*" multiple hidden>
+                <button id="chooseGalleryFolderButton" type="button" class="btn-outline-gold rounded-full px-5 py-3 flex items-center justify-center gap-2" aria-label="Choose a folder for gallery photos">
+                    <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+                    <span>CHOOSE PHOTO FOLDER</span>
+                </button>
+                <button id="addGalleryPhotoButton" type="button" class="btn-royal-gold rounded-full w-14 h-14 flex items-center justify-center shadow-[0_0_22px_rgba(212,175,55,0.28)] hover:scale-105 transition-transform" aria-label="Add photos to gallery" title="Add photos to gallery">
+                    <i class="fa-solid fa-plus text-xl" aria-hidden="true"></i>
+                </button>
+                <span class="font-cinzel text-xs tracking-wider text-gold-light">ADD PHOTOS</span>
+                <p id="galleryFolderStatus" class="text-gray-400 text-xs text-center" aria-live="polite">Choose a folder in your website project to save gallery photos there.</p>
+                <p id="galleryUploadStatus" class="text-sm text-gold-light text-center min-h-5" role="status" aria-live="polite"></p>
+            </div>
+
+            <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+            <div id="galleryEmptyState" class="luxury-glass max-w-2xl mx-auto p-8 sm:p-12 rounded-xl text-center">
+                <i class="fa-solid fa-images text-gold text-3xl mb-4" aria-hidden="true"></i>
+                <p class="font-cinzel text-gold-light tracking-wider">Choose your photo folder, then use the + button to add event photos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. WHY CHOOSE BALAJI EVENTS? -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 bg-obsidian relative border-t border-gold/15">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">The Royal Standard</span>
+                <h2 class="font-cinzel font-bold text-3xl sm:text-5xl gold-gradient-text mt-2">WHY CHOOSE BALAJI EVENTS?</h2>
+                <div class="royal-divider">
+                    <span class="line"></span>
+                    <i class="fa-solid fa-star text-gold text-xs"></i>
+                    <span class="line"></span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="luxury-glass p-7 rounded-xl text-center reveal-on-scroll">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/10 border border-gold flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-medal text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-base text-gold-light">15+ Years of Professional Experience</h3>
+                    <p class="text-xs text-gray-300 mt-3 leading-relaxed">Over a decade and a half of proven mastery executing grand weddings and elite celebrations across Visakhapatnam.</p>
+                </div>
+
+                <div class="luxury-glass p-7 rounded-xl text-center reveal-on-scroll">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/10 border border-gold flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-fan text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-base text-gold-light">Luxury & Creative Decorations</h3>
+                    <p class="text-xs text-gray-300 mt-3 leading-relaxed">Signature heavy floral installations, imported blooms, crystal chandeliers, and bespoke stage architecture.</p>
+                </div>
+
+                <div class="luxury-glass p-7 rounded-xl text-center reveal-on-scroll">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/10 border border-gold flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-calendar-check text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-base text-gold-light">All Types of Event Planning</h3>
+                    <p class="text-xs text-gray-300 mt-3 leading-relaxed">Complete turn-key management for weddings, receptions, engagements, haldi, corporate galas, and private milestones.</p>
+                </div>
+
+                <div class="luxury-glass p-7 rounded-xl text-center reveal-on-scroll">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/10 border border-gold flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-wand-magic-sparkles text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-base text-gold-light">Customized Event Designs</h3>
+                    <p class="text-xs text-gray-300 mt-3 leading-relaxed">Every stage, mandap, and entrance is custom-tailored to reflect your family's heritage and personal vision.</p>
+                </div>
+
+                <div class="luxury-glass p-7 rounded-xl text-center reveal-on-scroll">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/10 border border-gold flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-users-gear text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-base text-gold-light">Professional Team</h3>
+                    <p class="text-xs text-gray-300 mt-3 leading-relaxed">Dedicated floral artisans, lighting engineers, stage architects, and on-site hospitality coordinators.</p>
+                </div>
+
+                <div class="luxury-glass p-7 rounded-xl text-center reveal-on-scroll">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/10 border border-gold flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-magnifying-glass-plus text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-base text-gold-light">Quality Service & Attention to Detail</h3>
+                    <p class="text-xs text-gray-300 mt-3 leading-relaxed">From fresh flower fragrance to pinpoint spotlight angles, no detail is ever overlooked.</p>
+                </div>
+
+                <div class="luxury-glass p-7 rounded-xl text-center md:col-span-2 reveal-on-scroll flex flex-col justify-center">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-gold/10 border border-gold flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-champagne-glasses text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-lg text-gold-light">Memorable Celebrations</h3>
+                    <p class="text-xs sm:text-sm text-gray-300 mt-2 max-w-lg mx-auto leading-relaxed">
+                        We don't just decorate venues—we craft timeless royal atmospheres that your family and guests will cherish for generations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. OUR EVENT PLANNER PROFILE SECTION -->
+    <section id="planner" class="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden border-t border-gold/20">
+        <!-- Luxury Event Photography Backdrop -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/3014856/pexels-photo-3014856.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Luxury event backdrop" class="w-full h-full object-cover opacity-20" loading="lazy" decoding="async">
+            <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/95 to-obsidian/85"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto">
+            <div class="luxury-glass rounded-2xl p-8 sm:p-12 md:p-16 border-2 border-gold/40 reveal-on-scroll">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+                    <!-- Royal Monogram Crest -->
+                    <div class="md:col-span-4 flex flex-col items-center">
+                        <div class="w-44 h-44 rounded-full p-2 bg-gradient-to-tr from-gold-dark via-gold-light to-gold shadow-[0_0_40px_rgba(212,175,55,0.4)]">
+                            <div class="w-full h-full rounded-full bg-obsidian flex flex-col items-center justify-center border border-gold/40">
+                                <span class="font-cinzel font-extrabold text-5xl gold-gradient-text tracking-wider">BE</span>
+                                <span class="font-cinzel text-[9px] tracking-[0.25em] text-gold-light mt-1 uppercase">Est. 15+ Yrs</span>
+                            </div>
+                        </div>
+                        <div class="mt-5 text-center">
+                            <span class="inline-block px-4 py-1 rounded-full bg-gold/15 border border-gold/40 font-cinzel text-xs text-gold tracking-widest">
+                                15+ YEARS EXPERIENCE
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Planner Bio -->
+                    <div class="md:col-span-8 text-center md:text-left">
+                        <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">Visionary Leadership</span>
+                        <h2 class="font-cinzel font-extrabold text-3xl sm:text-5xl gold-gradient-text mt-2">P. SRINU</h2>
+                        <p class="font-cinzel text-sm sm:text-base tracking-widest text-gold-light mt-1">
+                            Founder &amp; Event Planner – BALAJI EVENTS
+                        </p>
+                        <div class="w-20 h-0.5 bg-gold my-5 mx-auto md:mx-0"></div>
+                        <blockquote class="font-cormorant italic text-2xl sm:text-3xl text-gray-100 leading-relaxed">
+                            "With over 15 years of experience, P. Srinu is dedicated to transforming celebrations into beautiful memories through creativity, planning and extraordinary event designs."
+                        </blockquote>
+                        <div class="mt-8 flex flex-wrap justify-center md:justify-start gap-4">
+                            <a href="tel:+919866902188" class="btn-royal-gold px-6 py-3 rounded text-xs flex items-center gap-2">
+                                <i class="fa-solid fa-phone"></i> CONSULT WITH P. SRINU
+                            </a>
+                            <a href="https://wa.me/919866902188?text=Hello%20P.%20Srinu%20(Balaji%20Events),%20I%20would%20like%20to%20plan%20a%20luxury%20event." target="_blank" rel="noopener" class="btn-outline-gold px-6 py-3 rounded text-xs flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-green-400 text-base"></i> WHATSAPP DIRECT
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. CONTACT US & GOOGLE MAPS SECTION -->
+    <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 bg-velvet relative border-t border-gold/15">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">Begin Your Royal Journey</span>
+                <h2 class="font-cinzel font-bold text-3xl sm:text-5xl gold-gradient-text mt-2">LET'S PLAN YOUR DREAM EVENT</h2>
+                <div class="royal-divider">
+                    <span class="line"></span>
+                    <i class="fa-solid fa-crown text-gold text-xs"></i>
+                    <span class="line"></span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Left Column: Direct Details, Action Buttons & Google Map -->
+                <div class="lg:col-span-5 space-y-6 reveal-on-scroll">
+                    <div class="luxury-glass p-8 rounded-2xl">
+                        <h3 class="font-cinzel font-bold text-2xl gold-gradient-text">BALAJI EVENTS</h3>
+                        <p class="font-cinzel text-xs tracking-widest text-gold-light mt-1">Event Planner: P. SRINU</p>
+
+                        <div class="space-y-5 mt-6 text-sm text-gray-200">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-gold/15 border border-gold/40 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone text-gold"></i>
+                                </div>
+                                <div>
+                                    <span class="block text-xs text-gold uppercase tracking-wider font-cinzel">Direct Phone</span>
+                                    <a href="tel:+919866902188" class="text-lg font-semibold text-white hover:text-gold transition-colors">9866902188</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-gold/15 border border-gold/40 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot text-gold"></i>
+                                </div>
+                                <div>
+                                    <span class="block text-xs text-gold uppercase tracking-wider font-cinzel">Office Address</span>
+                                    <p class="text-gray-200 leading-relaxed mt-1">
+                                        Near Oak Valley International School,<br>
+                                        VUDA Colony, Gajuwaka,<br>
+                                        Visakhapatnam, Andhra Pradesh, India.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Click-to-Call & WhatsApp Enquiry Buttons -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-8">
+                            <a href="tel:+919866902188" class="btn-royal-gold py-3.5 px-4 rounded text-xs text-center flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-phone-volume"></i> CALL NOW
+                            </a>
+                            <a href="https://wa.me/919866902188?text=Hello%20BALAJI%20EVENTS,%20I%20would%20like%20to%20enquire%20about%20event%20planning%20and%20decoration." target="_blank" rel="noopener" class="py-3.5 px-4 rounded text-xs font-cinzel font-bold tracking-wider text-center flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white shadow-[0_0_20px_rgba(37,211,102,0.3)] transition-all">
+                                <i class="fa-brands fa-whatsapp text-base"></i> WHATSAPP ENQUIRY
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps Location Section -->
+                    <div class="luxury-glass p-2 rounded-2xl overflow-hidden border border-gold/30">
+                        <iframe 
+                            title="Balaji Events Office Location - VUDA Colony, Gajuwaka, Visakhapatnam"
+                            src="https://maps.google.com/maps?q=Near%20Oak%20Valley%20International%20School%2C%20VUDA%20Colony%2C%20Gajuwaka%2C%20Visakhapatnam%2C%20Andhra%20Pradesh%20530026&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                            class="w-full h-64 rounded-xl filter contrast-125" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                        <div class="px-4 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                            <p class="text-xs text-gray-300 leading-relaxed">
+                                <span class="block font-cinzel text-gold tracking-wider mb-1">BALAJI EVENTS OFFICE</span>
+                                Near Oak Valley International School, VUDA Colony, Gajuwaka, Visakhapatnam.
+                            </p>
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Oak+Valley+International+School,+VUDA+Colony,+Gajuwaka,+Visakhapatnam,+Andhra+Pradesh" target="_blank" rel="noopener" class="btn-outline-gold shrink-0 px-4 py-2 rounded text-[10px] flex items-center gap-2">
+                                <i class="fa-solid fa-location-arrow text-gold"></i> GET DIRECTIONS
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Functional Contact Enquiry Form -->
+                <div class="lg:col-span-7 reveal-on-scroll">
+                    <div class="luxury-glass p-8 sm:p-10 rounded-2xl border border-gold/40">
+                        <h3 class="font-cinzel font-bold text-2xl text-gold-light">Send a Royal Event Enquiry</h3>
+                        <p class="text-xs text-gray-400 mt-1">Fill in your celebration details below to send an instant enquiry directly to P. Srinu.</p>
+
+                        <form id="enquiryForm" class="mt-6 space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="clientName" class="block font-cinzel text-xs text-gold tracking-wider mb-2">YOUR FULL NAME *</label>
+                                    <input type="text" id="clientName" required placeholder="Enter your name" 
+                                           class="w-full px-4 py-3 rounded-lg bg-obsidian/90 border border-gold/30 text-white text-sm focus:outline-none focus:border-gold transition-colors">
+                                </div>
+                                <div>
+                                    <label for="clientPhone" class="block font-cinzel text-xs text-gold tracking-wider mb-2">PHONE NUMBER *</label>
+                                    <input type="tel" id="clientPhone" required placeholder="Enter mobile number" 
+                                           class="w-full px-4 py-3 rounded-lg bg-obsidian/90 border border-gold/30 text-white text-sm focus:outline-none focus:border-gold transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="eventType" class="block font-cinzel text-xs text-gold tracking-wider mb-2">EVENT TYPE *</label>
+                                    <select id="eventType" required 
+                                            class="w-full px-4 py-3 rounded-lg bg-obsidian/90 border border-gold/30 text-white text-sm focus:outline-none focus:border-gold transition-colors">
+                                        <option value="Luxury Wedding Planning">Luxury Wedding Planning</option>
+                                        <option value="Wedding Stage Decoration">Wedding Stage Decoration</option>
+                                        <option value="Engagement Ceremony">Engagement Ceremony</option>
+                                        <option value="Reception Event">Reception Event</option>
+                                        <option value="Haldi &amp; Mehendi Function">Haldi &amp; Mehendi Function</option>
+                                        <option value="Birthday Celebration">Birthday Celebration</option>
+                                        <option value="Baby Shower Celebration">Baby Shower Celebration</option>
+                                        <option value="Corporate Event">Corporate Event</option>
+                                        <option value="Anniversary Celebration">Anniversary Celebration</option>
+                                        <option value="Traditional / Cultural Event">Traditional &amp; Cultural Event</option>
+                                        <option value="Outdoor Event">Outdoor Event</option>
+                                        <option value="Customized Special Occasion">Customized Special Occasion</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="eventDate" class="block font-cinzel text-xs text-gold tracking-wider mb-2">EVENT DATE *</label>
+                                    <input type="date" id="eventDate" required 
+                                           class="w-full px-4 py-3 rounded-lg bg-obsidian/90 border border-gold/30 text-white text-sm focus:outline-none focus:border-gold transition-colors">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="eventMessage" class="block font-cinzel text-xs text-gold tracking-wider mb-2">EVENT DETAILS &amp; VENUE PREFERENCES</label>
+                                <textarea id="eventMessage" rows="4" placeholder="Tell us about your venue, expected guests, floral preferences, or stage vision..." 
+                                          class="w-full px-4 py-3 rounded-lg bg-obsidian/90 border border-gold/30 text-white text-sm focus:outline-none focus:border-gold transition-colors"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-royal-gold w-full py-4 rounded-lg text-sm flex items-center justify-center gap-3">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>SUBMIT &amp; CONNECT ON WHATSAPP</span>
+                            </button>
+
+                            <div id="formSuccessBanner" class="hidden p-4 rounded-lg bg-gold/15 border border-gold text-center text-xs text-gold-light">
+                                Thank you! Your enquiry has been prepared and connected to P. Srinu (9866902188).
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIGITAL LUXURY VISITING CARD SECTION (BE LOGO + P. SRINU) -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-obsidian border-t border-gold/20">
+        <div class="max-w-4xl mx-auto text-center reveal-on-scroll">
+            <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">Official Executive Card</span>
+            <h2 class="font-cinzel font-bold text-2xl sm:text-4xl gold-gradient-text mt-2">DIGITAL VISITING CARD</h2>
+            <p class="text-xs text-gray-400 mt-2 mb-10">Hover or tap the card below to flip</p>
+
+            <!-- 3D Interactive Luxury Visiting Card -->
+            <div class="vcard-perspective w-full max-w-[460px] h-[270px] mx-auto cursor-pointer" onclick="this.classList.toggle('flipped')">
+                <div class="vcard-inner">
+                    
+                    <!-- FRONT OF VISITING CARD: BE MONOGRAM LOGO -->
+                    <div class="vcard-face bg-gradient-to-br from-[#14141C] via-[#07070A] to-[#16130B] border-2 border-gold shadow-[0_20px_50px_rgba(212,175,55,0.25)] p-6 flex flex-col items-center justify-center relative overflow-hidden">
+                        <!-- Decorative Corner Filigree Lines -->
+                        <div class="absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-gold/60"></div>
+                        <div class="absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-gold/60"></div>
+                        <div class="absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-gold/60"></div>
+                        <div class="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-gold/60"></div>
+
+                        <!-- BE Monogram Logo -->
+                        <div class="w-20 h-20 rounded-full border-2 border-gold flex items-center justify-center bg-obsidian shadow-[0_0_25px_rgba(212,175,55,0.45)] mb-3">
+                            <span class="font-cinzel font-extrabold text-4xl gold-gradient-text tracking-tighter">BE</span>
+                        </div>
+                        <h3 class="font-cinzel font-extrabold text-2xl tracking-[0.2em] gold-gradient-text">BALAJI EVENTS</h3>
+                        <p class="font-cormorant italic text-base text-gold-light mt-1">"Your Dreams, Our Grand Celebrations."</p>
+                        <span class="mt-3 text-[10px] font-cinzel tracking-[0.25em] text-gray-400 uppercase">Luxury Event Planning &amp; Floral Decor</span>
+                    </div>
+
+                    <!-- BACK OF VISITING CARD: P. SRINU CONTACT DETAILS -->
+                    <div class="vcard-face vcard-back bg-gradient-to-br from-[#0A0A0E] via-[#15141C] to-[#08080B] border-2 border-gold shadow-[0_20px_50px_rgba(212,175,55,0.25)] p-6 sm:p-7 flex flex-col justify-between text-left relative overflow-hidden">
+                        <div class="flex items-center justify-between border-b border-gold/30 pb-3">
+                            <div>
+                                <h4 class="font-cinzel font-bold text-xl gold-gradient-text tracking-wider">P. SRINU</h4>
+                                <p class="font-cinzel text-[10px] tracking-[0.2em] text-gold-light uppercase">Founder &amp; Luxury Event Planner</p>
+                            </div>
+                            <div class="w-11 h-11 rounded-full border border-gold flex items-center justify-center bg-obsidian">
+                                <span class="font-cinzel font-bold text-base gold-gradient-text">BE</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2.5 text-xs text-gray-200 my-auto py-2">
+                            <p class="flex items-center gap-3">
+                                <i class="fa-solid fa-phone text-gold w-4"></i>
+                                <a href="tel:+919866902188" class="font-semibold text-sm text-white hover:text-gold">+91 9866902188</a>
+                            </p>
+                            <p class="flex items-center gap-3">
+                                <i class="fa-brands fa-whatsapp text-green-400 w-4 text-sm"></i>
+                                <a href="https://wa.me/919866902188" target="_blank" rel="noopener" class="hover:text-gold">WhatsApp: 9866902188</a>
+                            </p>
+                            <p class="flex items-start gap-3">
+                                <i class="fa-solid fa-location-dot text-gold w-4 mt-0.5"></i>
+                                <span class="leading-snug text-gray-300">Near Oak Valley International School, VUDA Colony, Gajuwaka, Visakhapatnam, AP.</span>
+                            </p>
+                        </div>
+
+                        <div class="pt-2 border-t border-gold/25 flex items-center justify-between text-[10px] font-cinzel text-gold-light tracking-widest">
+                            <span>BALAJI EVENTS</span>
+                            <span>15+ YEARS EXCELLENCE</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FOOTER -->
+    <footer class="bg-[#040406] border-t border-gold/25 pt-16 pb-10 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-gold/15 text-center md:text-left">
+                <!-- Brand Column -->
+                <div>
+                    <div class="flex items-center justify-center md:justify-start gap-3">
+                        <div class="w-10 h-10 rounded-full border border-gold flex items-center justify-center bg-velvet">
+                            <span class="font-cinzel font-bold text-base gold-gradient-text">BE</span>
+                        </div>
+                        <span class="font-cinzel font-bold text-xl tracking-widest gold-gradient-text">BALAJI EVENTS</span>
+                    </div>
+                    <p class="font-cormorant italic text-xl text-gold-light mt-3">
+                        "Your Dreams, Our Grand Celebrations."
+                    </p>
+                    <p class="text-xs text-gray-400 mt-2">
+                        15+ Years of Experience in Creating Memorable Events.
+                    </p>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="flex flex-col items-center justify-center">
+                    <span class="font-cinzel text-xs tracking-[0.25em] text-gold uppercase mb-4">Quick Navigation</span>
+                    <div class="flex flex-wrap justify-center gap-x-4 gap-y-2 font-cinzel text-xs tracking-widest text-gray-300">
+                        <a href="#home" class="hover:text-gold transition-colors">Home</a>
+                        <span class="text-gold/40">|</span>
+                        <a href="#about" class="hover:text-gold transition-colors">About Us</a>
+                        <span class="text-gold/40">|</span>
+                        <a href="#services" class="hover:text-gold transition-colors">Services</a>
+                        <span class="text-gold/40">|</span>
+                        <a href="#gallery" class="hover:text-gold transition-colors">Gallery</a>
+                        <span class="text-gold/40">|</span>
+                        <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Contact & Socials -->
+                <div class="md:text-right flex flex-col items-center md:items-end justify-center">
+                    <p class="text-sm text-gray-200 font-medium">
+                        <i class="fa-solid fa-phone text-gold mr-2"></i>Phone: <a href="tel:+919866902188" class="text-gold-light hover:underline">9866902188</a>
+                    </p>
+                    <p class="text-xs text-gray-400 mt-1.5">
+                        <i class="fa-solid fa-location-dot text-gold mr-2"></i>Location: Gajuwaka, Visakhapatnam
+                    </p>
+                    <div class="flex items-center gap-3 mt-4">
+                        <a href="https://wa.me/919866902188" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full border border-gold/40 flex items-center justify-center text-gold hover:bg-gold hover:text-obsidian transition-all">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="tel:+919866902188" aria-label="Call" class="w-9 h-9 rounded-full border border-gold/40 flex items-center justify-center text-gold hover:bg-gold hover:text-obsidian transition-all">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                        <a href="#gallery" aria-label="Instagram Portfolio" class="w-9 h-9 rounded-full border border-gold/40 flex items-center justify-center text-gold hover:bg-gold hover:text-obsidian transition-all">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-2">
+                <p>&copy; 2026 BALAJI EVENTS. All Rights Reserved. | Led by P. Srinu</p>
+                <p class="font-cinzel text-[11px] tracking-widest text-gold/70">BALAJI EVENTS – Every Celebration Deserves Royalty.</p>
+            </div>
+        </div>
+    </footer>
+    </main>
+
+    <!-- FLOATING WHATSAPP & CALL QUICK BUTTONS -->
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col gap-3">
+        <a href="tel:+919866902188" aria-label="Call Balaji Events" class="floating-action w-12 h-12 rounded-full bg-obsidian border-2 border-gold text-gold flex items-center justify-center shadow-[0_0_20px_rgba(212,175,55,0.5)] hover:scale-110 transition-transform">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://wa.me/919866902188?text=Hello%20BALAJI%20EVENTS,%20I%20would%20like%20to%20plan%20an%20event." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="floating-action w-12 h-12 p-3.5 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-[0_0_25px_rgba(37,211,102,0.5)] hover:scale-110 transition-transform">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+    </div>
+
+    <!-- FULLSCREEN GALLERY LIGHTBOX MODAL -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-obsidian/95 backdrop-blur-lg flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" onclick="closeLightbox()">
+        <button id="lightboxClose" type="button" aria-label="Close lightbox" class="absolute top-6 right-6 text-gold text-3xl hover:scale-110 transition-transform w-11 h-11">&times;</button>
+        <div class="max-w-5xl w-full text-center" onclick="event.stopPropagation()">
+            <img id="lightboxImg" src="" alt="Luxury event preview" class="max-h-[80vh] max-w-full mx-auto rounded-xl border-2 border-gold shadow-[0_0_50px_rgba(212,175,55,0.3)]">
+            <h4 id="lightboxTitle" class="font-cinzel text-xl gold-gradient-text mt-4"></h4>
+        </div>
+    </div>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = !mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+            mobileMenuBtn.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                mobileMenuBtn.setAttribute('aria-label', 'Open navigation menu');
+            });
+        });
+
+        // Scroll Reveal Animations
+        const observerOptions = { threshold: 0.12 };
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => revealObserver.observe(el));
+
+        // Gallery Category Filtering
+        const filterBtns = document.querySelectorAll('.gallery-filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('btn-royal-gold');
+                    b.classList.add('btn-outline-gold');
+                    b.setAttribute('aria-pressed', 'false');
+                });
+                btn.classList.remove('btn-outline-gold');
+                btn.classList.add('btn-royal-gold');
+                btn.setAttribute('aria-pressed', 'true');
+
+                const filter = btn.getAttribute('data-filter');
+                galleryItems.forEach(item => {
+                    const categories = item.getAttribute('data-category').split(' ');
+                    if (filter === 'all' || categories.includes(filter)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Lightbox Controls
+        function openLightbox(element) {
+            const image = element.querySelector('img');
+            const imgSrc = image.src;
+            const title = element.querySelector('h3').innerText;
+            document.getElementById('lightboxImg').src = imgSrc;
+            document.getElementById('lightboxImg').alt = image.alt;
+            document.getElementById('lightboxTitle').innerText = title;
+            document.getElementById('lightboxModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            document.getElementById('lightboxClose').focus();
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        const galleryPhotoInput = document.getElementById('galleryPhotoInput');
+        const galleryPhotoGrid = document.getElementById('galleryGrid');
+        const galleryEmptyState = document.getElementById('galleryEmptyState');
+        const galleryUploadStatus = document.getElementById('galleryUploadStatus');
+        const galleryFolderStatus = document.getElementById('galleryFolderStatus');
+        let galleryDirectoryHandle = null;
+
+        function displayGalleryPhoto(photo) {
+            const title = photo.name.replace(/\.[^/.]+$/, '').replace(/[_-]+/g, ' ').trim() || 'Event decoration';
+            const card = document.createElement('article');
+            card.className = 'gallery-item luxury-glass rounded-xl overflow-hidden group reveal-on-scroll';
+            card.tabIndex = 0;
+            card.setAttribute('role', 'button');
+            card.setAttribute('aria-label', `Open ${title} photo`);
+            card.setAttribute('aria-haspopup', 'dialog');
+
+            const image = document.createElement('img');
+            image.src = URL.createObjectURL(photo.blob || photo);
+            image.alt = `Event decoration: ${title}`;
+            image.className = 'w-full h-56 object-cover';
+            image.loading = 'lazy';
+            image.decoding = 'async';
+
+            const caption = document.createElement('div');
+            caption.className = 'p-4';
+            const heading = document.createElement('h3');
+            heading.className = 'font-cinzel font-bold text-sm text-gold-light';
+            heading.textContent = title;
+            caption.appendChild(heading);
+            card.append(image, caption);
+            card.addEventListener('click', () => openLightbox(card));
+            card.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    openLightbox(card);
+                }
+            });
+            galleryPhotoGrid.appendChild(card);
+            galleryEmptyState.classList.add('hidden');
+            revealObserver.observe(card);
+        }
+
+        async function loadGalleryFolderPhotos(directoryHandle) {
+            const imageFiles = [];
+            for await (const entry of directoryHandle.values()) {
+                if (entry.kind !== 'file') continue;
+                const file = await entry.getFile();
+                if (file.type.startsWith('image/')) imageFiles.push(file);
+            }
+            imageFiles.sort((first, second) => first.name.localeCompare(second.name));
+            galleryPhotoGrid.replaceChildren();
+            imageFiles.forEach(file => displayGalleryPhoto(file));
+            galleryEmptyState.classList.toggle('hidden', imageFiles.length > 0);
+        }
+
+        document.getElementById('chooseGalleryFolderButton').addEventListener('click', async () => {
+            if (!window.showDirectoryPicker) {
+                galleryFolderStatus.textContent = 'Folder access is not supported in this browser. Open the site in Chrome or Edge to save photos to a folder.';
+                galleryFolderStatus.classList.add('text-red-400');
+                return;
+            }
+
+            try {
+                const directoryHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
+                galleryDirectoryHandle = directoryHandle;
+                galleryFolderStatus.textContent = `Selected folder: ${directoryHandle.name}. Select this site's assets/images/gallery folder.`;
+                galleryFolderStatus.classList.remove('text-red-400');
+                galleryUploadStatus.textContent = '';
+                await loadGalleryFolderPhotos(directoryHandle);
+            } catch (error) {
+                if (error.name === 'AbortError') return;
+                console.error('Unable to open the gallery photo folder:', error);
+                galleryFolderStatus.textContent = 'Could not open that folder. Please choose a writable photo folder.';
+                galleryFolderStatus.classList.add('text-red-400');
+            }
+        });
+
+        document.getElementById('addGalleryPhotoButton').addEventListener('click', () => {
+            if (!galleryDirectoryHandle) {
+                galleryUploadStatus.textContent = 'Choose a photo folder first.';
+                galleryUploadStatus.classList.add('text-red-400');
+                return;
+            }
+            galleryPhotoInput.click();
+        });
+
+        galleryPhotoInput.addEventListener('change', async () => {
+            const files = Array.from(galleryPhotoInput.files || []);
+            if (!files.length) return;
+
+            galleryUploadStatus.textContent = 'Copying selected photos to the chosen folder...';
+            galleryUploadStatus.classList.remove('text-red-400');
+            let added = 0;
+            let failed = 0;
+            for (const file of files) {
+                if (!file.type.startsWith('image/')) {
+                    failed += 1;
+                    continue;
+                }
+
+                try {
+                    let name = file.name;
+                    let suffix = 2;
+                    while (true) {
+                        try {
+                            await galleryDirectoryHandle.getFileHandle(name);
+                            const extensionIndex = file.name.lastIndexOf('.');
+                            const baseName = extensionIndex > 0 ? file.name.slice(0, extensionIndex) : file.name;
+                            const extension = extensionIndex > 0 ? file.name.slice(extensionIndex) : '';
+                            name = `${baseName} (${suffix})${extension}`;
+                            suffix += 1;
+                        } catch (error) {
+                            if (error.name === 'NotFoundError') break;
+                            throw error;
+                        }
+                    }
+
+                    const fileHandle = await galleryDirectoryHandle.getFileHandle(name, { create: true });
+                    const writable = await fileHandle.createWritable();
+                    await writable.write(file);
+                    await writable.close();
+                    displayGalleryPhoto(await fileHandle.getFile());
+                    added += 1;
+                } catch (error) {
+                    console.error(`Unable to copy gallery photo "${file.name}" to the selected folder:`, error);
+                    failed += 1;
+                }
+            }
+
+            if (failed) {
+                galleryUploadStatus.textContent = `${added} photo(s) copied to the folder; ${failed} could not be copied.`;
+                galleryUploadStatus.classList.add('text-red-400');
+            } else {
+                galleryUploadStatus.textContent = `${added} photo(s) copied to ${galleryDirectoryHandle.name}.`;
+            }
+            galleryPhotoInput.value = '';
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !document.getElementById('lightboxModal').classList.contains('hidden')) {
+                closeLightbox();
+            }
+        });
+
+        // Functional Enquiry Form -> Direct WhatsApp Formatting to 919866902188
+        document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('clientName').value.trim();
+            const phone = document.getElementById('clientPhone').value.trim();
+            const eventType = document.getElementById('eventType').value;
+            const eventDate = document.getElementById('eventDate').value;
+            const message = document.getElementById('eventMessage').value.trim();
+
+            const whatsappText =
+                `*ROYAL EVENT ENQUIRY - BALAJI EVENTS*\n` +
+                `------------------------------------\n` +
+                `*Name:* ${name}\n` +
+                `*Phone:* ${phone}\n` +
+                `*Event Type:* ${eventType}\n` +
+                `*Event Date:* ${eventDate}\n` +
+                `*Details:* ${message || 'Looking for luxury floral decoration and event planning.'}`;
+
+            document.getElementById('formSuccessBanner').classList.remove('hidden');
+            window.open(`https://wa.me/919866902188?text=${encodeURIComponent(whatsappText)}`, '_blank');
+        });
+    </script>
+</body>
+</html>
